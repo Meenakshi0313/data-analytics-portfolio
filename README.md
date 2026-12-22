@@ -19,7 +19,7 @@ Entry-level Data Analyst portfolio featuring end-to-end SQL pipelines (T-SQL & M
 | Project | Stack | Focus | Links |
 | :--- | :--- | :--- | :--- |
 | **AdventureWorks Sales Analytics** | T-SQL, Power BI, DAX | Star-schema views over `AdventureWorksDW2025`, bookmark-driven filters, dynamic tooltips, and reseller/demographic analysis | [GitHub Repo](https://github.com/Meenakshi0313/adventureworks-sales-analytics-powerbi) |
-| **Olist E-Commerce Analytics** | T-SQL, Tableau Public | Medallion SQL pipeline (~100K orders), 4-page dashboard suite tracking delivery SLA bottlenecks and review-score impact | [GitHub Repo](https://github.com/Meenakshi0313/olist-ecommerce-analytics-tableau)] |
+| **Olist E-Commerce Analytics** | T-SQL, Tableau Public | Medallion SQL pipeline (~100K orders), 4-page dashboard suite tracking delivery SLA bottlenecks and review-score impact | [GitHub Repo](https://github.com/Meenakshi0313/olist-ecommerce-analytics-tableau) |
 | **Telecom Customer Churn Analysis** | Python, Tableau | Visual cohorts and revenue-exposure analysis to pinpoint retention risks across subscriber segments | [GitHub Repo](https://github.com/Meenakshi0313/telecom-customer-churn-retention-analysis) |
 | **Superstore Executive Sales Analysis** | Tableau, CSV | Two-page dashboard evaluating regional profitability, monthly trends, and margin leakage from heavy discounting | [GitHub Repo](https://github.com/Meenakshi0313/superstore-executive-sales-analysis) |
 
